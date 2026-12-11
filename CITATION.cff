@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use ostraka, please cite it as below."
+type: software
+title: ostraka
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Offline AI research app for Android — ask hard questions, get cited answers, in airplane mode with no network, no cloud, no permission prompts."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/ostraka"
+url: "https://museaibot.github.io/ostraka/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
